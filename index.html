@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perfiles | Actividad</title>
+  <!-- Enlaces a fuentes externas para mejorar la apariencia y accesibilidad -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Carga de estilos: hoja principal donde se define el layout con Flexbox y la parte responsiva -->
+  <link rel="stylesheet" href="src/styles/styles.css">
+</head>
+<body>
+  <!-- Estructura semántica: main como contenedor principal -->
+  <main class="page">
+    <!-- Sección que envuelve el contenido principal -->
+    <section class="wrapper">
+      <h1 class="title">Perfiles del equipo</h1>
+      <!-- Contenedor de tarjetas: se alinea y distribuye con Flexbox (ver .cards en CSS) -->
+      <div class="cards" role="list">
+        <!-- Tarjeta de perfil 1 -->
+        <article class="card" role="listitem">
+          <!-- 1) Imagen de perfil -->
+          <img class="avatar" src="src/img/1.jpeg" alt="Foto de perfil 1">
+          <!-- 2) Nombre completo -->
+          <h2 class="name">Luis Mejía</h2>
+          <!-- 3) Breve descripción/experiencia -->
+          <p class="bio">Estudiante de desarrollo de software con interés en Frontend y buenas prácticas.</p>
+          <!-- 4) Botón interactivo (no requiere funcionalidad) -->
+          <button class="btn" type="button" aria-label="Ver más sobre Tu Nombre">Ver más</button>
+        </article>
+        <!-- Tarjeta de perfil 2 -->
+        <article class="card" role="listitem">
+          <!-- 1) Imagen de perfil -->
+          <img class="avatar" src="src/img/2.jpeg" alt="Foto de perfil 2">
+          <!-- 2) Nombre completo -->
+          <h2 class="name">Pablo Rosas</h2>
+          <!-- 3) Breve descripción/experiencia -->
+          <p class="bio">Experiencia básica en HTML, CSS y trabajo en equipo en proyectos académicos.</p>
+          <!-- 4) Botón interactivo (no requiere funcionalidad) -->
+          <button class="btn" type="button" aria-label="Ver más sobre Compañero 1">Ver más</button>
+        </article>
+        <!-- Tarjeta de perfil 3 -->
+        <article class="card" role="listitem">
+          <!-- 1) Imagen de perfil -->
+          <img class="avatar" src="src/img/3.jpeg" alt="Foto de perfil 3">
+          <!-- 2) Nombre completo -->
+          <h2 class="name">Martín Bogarín</h2>
+          <!-- 3) Breve descripción/experiencia -->
+          <p class="bio">Interesado en JavaScript y en crear interfaces limpias y responsivas.</p>
+          <!-- 4) Botón interactivo (no requiere funcionalidad) -->
+          <button class="btn" type="button" aria-label="Ver más sobre Compañero 2">Ver más</button>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
